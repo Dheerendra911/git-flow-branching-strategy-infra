@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # NextOps Azure Infrastructure
 
 Ye project Terraform modules ka use karke Azure Resource Group, Virtual Network,
@@ -138,3 +139,6 @@ pass kiye jate hain.
 - Azure resource names globally unique ho sakte hain, especially storage
   account names.
 - VM password strong aur secure hona chahiye.
+=======
+# git-flow-branching-strategy-infra
+>>>>>>> 9af9d9e9738a50962d8272c48d404bbb07ba9970
